@@ -1,13 +1,18 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
-  //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-  // to see how IntelliJ IDEA suggests fixing it.
-  IO.println(String.format("Hello and welcome!"));
+//Test class Point2D
+    Point2D point2D = new Point2D();
+    System.out.println(point2D);
 
-  for (int i = 1; i <= 5; i++) {
-    //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-    // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-    IO.println("i = " + i);
-  }
+    point2D = new Point2D(4,7);
+    System.out.println(point2D);
+    System.out.println("---------------------------");
+
+//Test class Point3D
+    Point3D point3D = new Point3D();
+    System.out.println(point3D);
+
+    point3D = new Point3D(3,4,5);
+    System.out.println(point3D);
 }
